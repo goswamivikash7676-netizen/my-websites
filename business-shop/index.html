@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Name — Quality products near you</title>
+  <meta name="description" content="Shop Name: products, services, prices, timings and contact.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">📞 +91 98765 43210 &nbsp;·&nbsp; 🕘 Mon–Sat, 10am – 8pm</div>
+
+  <header class="nav">
+    <a href="#home" class="logo">🛍️ Shop Name</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit us</a>
+      <a href="#contact" class="btn small">Order now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="badge">Since 2015 · Trusted by 5,000+ customers</span>
+        <h1>Best quality products, <em>fair prices</em>, right in your city.</h1>
+        <p>Apne business ke baare me ek line yahan likhiye — aap kya bechte ho aur customer aapke paas kyun aaye.</p>
+        <div class="actions">
+          <a href="#products" class="btn">View products</a>
+          <a href="https://wa.me/919876543210" class="btn outline" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">🛒</div>
+    </section>
+
+    <section id="services" class="section">
+      <h2 class="title">What we offer</h2>
+      <div class="grid">
+        <div class="feature"><div class="icon">🚚</div><h3>Home delivery</h3><p>Free delivery within 5 km on orders above ₹499.</p></div>
+        <div class="feature"><div class="icon">✅</div><h3>Genuine products</h3><p>Only original brands, with proper bill and warranty.</p></div>
+        <div class="feature"><div class="icon">💳</div><h3>Easy payment</h3><p>UPI, cards, cash on delivery — jo aapko aasaan lage.</p></div>
+        <div class="feature"><div class="icon">🔁</div><h3>Easy returns</h3><p>7-day return if something is not right.</p></div>
+      </div>
+    </section>
+
+    <section id="products" class="section alt">
+      <h2 class="title">Popular products</h2>
+      <div class="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="daily">Daily needs</button>
+        <button class="chip" data-filter="home">Home</button>
+        <button class="chip" data-filter="gift">Gifts</button>
+      </div>
+      <div class="grid products">
+        <div class="product" data-cat="daily"><div class="pimg">🥛</div><h3>Product One</h3><p class="price">₹120 <s>₹150</s></p><button class="btn small add" data-item="Product One">Order on WhatsApp</button></div>
+        <div class="product" data-cat="home"><div class="pimg">🪴</div><h3>Product Two</h3><p class="price">₹349</p><button class="btn small add" data-item="Product Two">Order on WhatsApp</button></div>
+        <div class="product" data-cat="gift"><div class="pimg">🎁</div><h3>Product Three</h3><p class="price">₹599 <s>₹799</s></p><button class="btn small add" data-item="Product Three">Order on WhatsApp</button></div>
+        <div class="product" data-cat="daily"><div class="pimg">🍪</div><h3>Product Four</h3><p class="price">₹80</p><button class="btn small add" data-item="Product Four">Order on WhatsApp</button></div>
+        <div class="product" data-cat="home"><div class="pimg">🕯️</div><h3>Product Five</h3><p class="price">₹199</p><button class="btn small add" data-item="Product Five">Order on WhatsApp</button></div>
+        <div class="product" data-cat="gift"><div class="pimg">💐</div><h3>Product Six</h3><p class="price">₹449</p><button class="btn small add" data-item="Product Six">Order on WhatsApp</button></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2 class="title">What customers say</h2>
+      <div class="grid">
+        <blockquote>“Bahut achhi quality aur time pe delivery. Highly recommended!”<cite>— Rahul S. ⭐⭐⭐⭐⭐</cite></blockquote>
+        <blockquote>“Prices are fair and the staff is very helpful.”<cite>— Priya M. ⭐⭐⭐⭐⭐</cite></blockquote>
+        <blockquote>“Mera go-to shop. Har baar sab kuch mil jata hai.”<cite>— Amit K. ⭐⭐⭐⭐</cite></blockquote>
+      </div>
+    </section>
+
+    <section id="visit" class="section alt">
+      <h2 class="title">Visit our shop</h2>
+      <div class="visit">
+        <div>
+          <h3>📍 Address</h3>
+          <p>Shop No. 12, Main Market,<br>Your City, State – 000000</p>
+          <h3>🕘 Timings</h3>
+          <p>Monday – Saturday: 10:00 am – 8:00 pm<br>Sunday: Closed</p>
+          <a class="btn outline" href="https://maps.google.com/?q=Your+Shop+Address" target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <div class="map" aria-label="Map placeholder">🗺️<span>Google Maps embed yahan lagayein</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="title">Contact / Place an order</h2>
+      <form id="order-form">
+        <input name="name" placeholder="Your name" required>
+        <input name="phone" type="tel" placeholder="Phone number" required>
+        <textarea name="message" rows="4" placeholder="What do you need?" required></textarea>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+  <footer>
+    <p><strong>Shop Name</strong> · Main Market, Your City</p>
+    <p>© <span id="year"></span> Shop Name. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

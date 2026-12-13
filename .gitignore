@@ -1,0 +1,14 @@
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors / tools
+.vscode/
+.idea/
+.claude/
+
+# Dependencies / builds (agar baad me use karein)
+node_modules/
+dist/
+.env

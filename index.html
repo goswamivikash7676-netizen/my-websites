@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Websites</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f5f7; color: #1f2328; min-height: 100vh; padding: 4rem 6vw; }
+    h1 { font-size: 2.4rem; text-align: center; }
+    p.sub { text-align: center; color: #667085; margin: .5rem 0 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; max-width: 1100px; margin: 0 auto; }
+    a { display: block; background: #fff; border-radius: 16px; padding: 2rem; text-decoration: none; color: inherit; box-shadow: 0 4px 18px #0000000d; border-top: 6px solid var(--c); transition: transform .2s; }
+    a:hover { transform: translateY(-6px); }
+    .icon { font-size: 2.6rem; }
+    h2 { margin: .6rem 0 .3rem; }
+    a p { color: #667085; }
+  </style>
+</head>
+<body>
+  <h1>My Websites</h1>
+  <p class="sub">Chaar ready website templates — kisi par click karke kholiye.</p>
+  <div class="grid">
+    <a href="portfolio/index.html" style="--c:#6c8cff"><div class="icon">👨‍💻</div><h2>Portfolio</h2><p>Apne baare me, skills, projects aur contact.</p></a>
+    <a href="business-shop/index.html" style="--c:#e8590c"><div class="icon">🛍️</div><h2>Business / Shop</h2><p>Products, prices, timings, WhatsApp order.</p></a>
+    <a href="youtube-creator/index.html" style="--c:#ff2d2d"><div class="icon">▶️</div><h2>YouTube / Creator</h2><p>Channel, videos, playlists, brand collab.</p></a>
+    <a href="blog/index.html" style="--c:#0f766e"><div class="icon">✍️</div><h2>Blog</h2><p>Articles, categories, search, newsletter.</p></a>
+  </div>
+</body>
+</html>

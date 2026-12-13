@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Channel Name — Official Website</title>
+  <meta name="description" content="Official website of Channel Name: latest videos, playlists, socials and brand collaborations.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo"><span class="play">▶</span> Channel Name</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#videos">Videos</a>
+      <a href="#playlists">Playlists</a>
+      <a href="#about">About</a>
+      <a href="#collab">Collab</a>
+      <a href="https://www.youtube.com/@yourchannel?sub_confirmation=1" class="btn small" target="_blank" rel="noopener">Subscribe</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="avatar" aria-hidden="true">CN</div>
+      <h1>Channel Name</h1>
+      <p class="tagline">Har hafte naye videos — apne channel ki ek line ki pehchaan yahan likhiye.</p>
+      <div class="stats">
+        <div><strong data-count="125000">0</strong><span>Subscribers</span></div>
+        <div><strong data-count="320">0</strong><span>Videos</span></div>
+        <div><strong data-count="18000000">0</strong><span>Views</span></div>
+      </div>
+      <div class="actions">
+        <a href="https://www.youtube.com/@yourchannel?sub_confirmation=1" class="btn" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
+        <a href="#videos" class="btn ghost">Watch latest</a>
+      </div>
+    </section>
+
+    <section id="videos" class="section">
+      <h2 class="title">Latest videos</h2>
+      <!-- Har video ke liye data-id me YouTube video ID daaliye (youtube.com/watch?v=ISKO_COPY_KARO) -->
+      <div class="grid videos">
+        <article class="video" data-id="">
+          <div class="thumb v1"><span class="dur">12:34</span><span class="playbtn">▶</span></div>
+          <h3>Video title one goes here</h3><p>45K views · 2 days ago</p>
+        </article>
+        <article class="video" data-id="">
+          <div class="thumb v2"><span class="dur">08:10</span><span class="playbtn">▶</span></div>
+          <h3>Video title two goes here</h3><p>120K views · 1 week ago</p>
+        </article>
+        <article class="video" data-id="">
+          <div class="thumb v3"><span class="dur">15:02</span><span class="playbtn">▶</span></div>
+          <h3>Video title three goes here</h3><p>300K views · 2 weeks ago</p>
+        </article>
+        <article class="video" data-id="">
+          <div class="thumb v4"><span class="dur">00:58</span><span class="playbtn">▶</span></div>
+          <h3>Short #1 — quick tip</h3><p>1.2M views · 3 weeks ago</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="playlists" class="section dark">
+      <h2 class="title">Playlists</h2>
+      <div class="grid">
+        <a class="playlist" href="#"><span>📚</span><h3>Beginners Series</h3><p>12 videos</p></a>
+        <a class="playlist" href="#"><span>🎬</span><h3>Vlogs</h3><p>24 videos</p></a>
+        <a class="playlist" href="#"><span>⚡</span><h3>Shorts</h3><p>80 videos</p></a>
+        <a class="playlist" href="#"><span>🎙️</span><h3>Podcasts</h3><p>9 videos</p></a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="title">About the creator</h2>
+      <div class="about">
+        <p>Namaste! Main Your Name, is channel ka creator. Yahan apni kahani likhiye — channel kab shuru kiya, kis bare me videos banate ho, aur viewers ko kya milega.</p>
+        <div class="socials">
+          <a href="#">YouTube</a><a href="#">Instagram</a><a href="#">X / Twitter</a><a href="#">Telegram</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="collab" class="section dark">
+      <h2 class="title">Brand collaborations</h2>
+      <p class="center">Sponsorship, paid promotion ya collab ke liye contact kariye.</p>
+      <form id="collab-form">
+        <input name="brand" placeholder="Brand / Company name" required>
+        <input name="email" type="email" placeholder="Business email" required>
+        <textarea name="message" rows="4" placeholder="Tell me about the campaign" required></textarea>
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="player" hidden>
+    <div class="modal-box">
+      <button class="close" aria-label="Close video">✕</button>
+      <div class="frame"></div>
+    </div>
+  </div>
+
+  <footer>© <span id="year"></span> Channel Name · Made with ❤️ for my viewers</footer>
+  <script src="script.js"></script>
+</body>
+</html>
